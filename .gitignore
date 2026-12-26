@@ -1,0 +1,28 @@
+# Python y entorno
+__pycache__/
+*.py[codz]
+.venv/
+.ipynb_checkpoints/
+
+# Claves: nunca a un repositorio público
+.env
+.env.*
+credentials*.json
+client_secret*.json
+kaggle.json
+*.pem
+*.key
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+~$*
+
+# El vídeo se entrega en el Campus Virtual, no aquí
+*.mp4
+*.mov
+*.mkv
+*.webm
