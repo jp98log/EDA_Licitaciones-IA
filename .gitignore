@@ -26,3 +26,10 @@ desktop.ini
 *.mov
 *.mkv
 *.webm
+
+# Datos: no se suben hasta aclarar la licencia
+data/descargas/
+data/raw/*
+
+# Historial local de VS Code
+.history/
